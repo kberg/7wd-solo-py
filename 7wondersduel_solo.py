@@ -63,7 +63,7 @@ class Leader:
         print(self.name)
         print(', '.join(self.progres))
 
-hammurabi = Leader(String.HAMMURABI, String.JAUNE, String.ROND, [String.ECONOMIE, String.CINQ_POINTS])
+hammurabi = Leader(String.HAMMURABI, String.JAUNE, [String.ROND], [String.ECONOMIE, String.CINQ_POINTS])
 cleopatre = Leader(String.CLEOPATRE, String.BLEU, [String.TRIANGLE], [String.PHILOSOPHIE, String.AGRICULTURE])
 cesar = Leader(String.CESAR, String.VIOLET, [], [String.STRATEGIE])
 aristote = Leader(String.ARISTOTE, String.GRIS, [String.ROND], [String.LOI, String.MATHEMATIQUES])
