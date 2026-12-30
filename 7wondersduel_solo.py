@@ -66,7 +66,7 @@ class Leader:
 hammurabi = Leader(String.HAMMURABI, String.JAUNE, String.ROND, [String.ECONOMIE, String.CINQ_POINTS])
 cleopatre = Leader(String.CLEOPATRE, String.BLEU, [String.TRIANGLE], [String.PHILOSOPHIE, String.AGRICULTURE])
 cesar = Leader(String.CESAR, String.VIOLET, [], [String.STRATEGIE])
-aristote = Leader(String.ARISTOTE, String.GRIS, [String.ROND], [String.PHILOSOPHIE, String.MATHEMATIQUES])
+aristote = Leader(String.ARISTOTE, String.GRIS, [String.ROND], [String.LOI, String.MATHEMATIQUES])
 bilkis = Leader(String.BILKIS, String.MARRON, [String.ROND, String.TRIANGLE], [String.ECONOMIE])
 
 all_leaders = [hammurabi, cleopatre, cesar, aristote, bilkis]
